@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Dharma Teja Pola</h1>
 
-<h3 align="center">Researcher | Engineer | Builder</h3>
+<h3 align="center">Researcher | Builder</h3>
 
 <p align="center">
   <i>Exploring intelligent systems, understanding their limitations, and engineering what comes next.</i>
