@@ -19,7 +19,7 @@
 
 ---
 
-<img align="right" src="github.png" width="190" alt="Research and engineering illustration" />
+<img align="right" src="github.png" width="390" alt="Research and engineering illustration" />
 
 ### About me
 
