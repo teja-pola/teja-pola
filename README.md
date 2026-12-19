@@ -1,55 +1,145 @@
-<p align="center"> <img src="cogito.png" alt="corgito ergo sum" height ="100%" Width = "100%"/> </p>
-
-<h1 align="center">Hi 👋, I'm DHARMA TEJA </h1>
-<h3 align="center">DESIGNER & DEVELOPER</h3>
-
-<p align="left"> <img src="https://visitcount.itsvg.in/api?id=TEJA-POLA&icon=5&color1)](https://visitcount.itsvg.in)
- alt="teja-pola" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=TEJA-POLA&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4" alt="teja-pola" /></a> </p>
-
-
-<p align="left"> <a href="https://twitter.com/tejapola_" target="blank"><img src="https://img.shields.io/twitter/follow/tejapola_?logo=twitter&style=for-the-badge" alt="tejapola_" /></a> </p>
-<img align = "right" src="github.png" height ="200" alt="" /> </p>
-
-- 🌱 I’m currently learning **AI, WEB2, WEB3**
-
-- 👯 I’d love to collaborate for **HACKATHONS**
-
-- 🤝 I’m looking for help with **Web3**
-
-- 💬 Ask me about **Web development and Web3**
-
-- 📫 How to reach me **dteja24682gmail.com**
-
-- 📄 Know about my experiences [RESUME](https://drive.google.com/file/d/1VRd5ZVimJfhQCccWjNqkY2bNlVRqmAI3/view?usp=sharing)
-
-- ⚡ When I'm not coding- [**I do video editing and storytelling for content**](https://www.instagram.com/teja.techh/)
-
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/tejapola_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tejapola_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/dharmatejapola/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/dharmatejapola/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/teja.techh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/teja.techh/" height="30" width="40" /></a>
-<a href="https://www.behance.net/dharmateja21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="https://www.behance.net/dharmateja21" height="30" width="40" /></a>
+ <p align="center">
+  <img src="cogito.png" alt="Cogito ergo sum" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,figma,ts,js,mongodb,azure,babel,bash,bootstrap,bun,c,cloudflare,deno,django,express,firebase,flask,gcp,vite,xd,npm,workers,wordpress,materialui,tailwind,java,python,git,github,aws,docker,postman,py,ruby,supabase,postgres" />
+<h1 align="center">Hi, I'm Dharma Teja Pola</h1>
+
+<h3 align="center">Researcher | Engineer | Builder</h3>
+
+<p align="center">
+  <i>Exploring intelligent systems, understanding their limitations, and engineering what comes next.</i>
 </p>
 
-<h3 align="LET">SUPPORT:</h3>
-<p align="LEFT"><a href="https://www.buymeacoffee.com/tejapola"> <img align="CENTER" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="tejapola" /></a></p>
+<p align="center">
+  <a href="https://linkedin.com/in/dharmatejapola">LinkedIn</a> ·
+  <a href="https://twitter.com/tejapola_">X</a> ·
+  <a href="https://www.instagram.com/teja.techh/">Instagram</a> ·
+  <a href="https://www.behance.net/dharmateja21">Behance</a>
+</p>
 
+---
 
-<hr>
-<h3 align="LEFT">STATS:</h3>
-<p align="LEFT"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=teja-pola&theme=dark&hide_border=false" alt="teja-pola"/></p>
-<br>
+<img align="right" src="github.png" width="190" alt="Research and engineering illustration" />
 
+### About me
 
+I'm Dharma Teja, an AI engineer, researcher and product builder interested in understanding how intelligent systems work, where they fail, and how to make them more reliable.
 
+Currently working as an **AI Data Engineer Intern at ProductSquads**, exploring LLM systems, retrieval architectures, document intelligence and agentic workflows.
 
+My work spans research, experimentation, open-source development and building AI-powered products.
+
+I believe in going beyond making things work. I want to understand the underlying systems, question their limitations and build solutions grounded in evidence.
+
+### Research interests
+
+- **LLM Security:** Adversarial prompting, indirect jailbreaks, prompt injection and robustness.
+- **RAG Reliability:** Retrieval quality, evidence grounding, hallucination analysis and document validation.
+- **Agentic AI:** Autonomous workflows, tool use, MCP and multi-step reasoning systems.
+- **Multimodal AI:** Human-AI interaction, voice, emotion-aware systems and AI mental health.
+- **Trustworthy AI:** Evaluation, safety, reliability and responsible deployment.
+
+### Research & exploration
+
+**LLM Security and Adversarial Robustness**
+
+Investigating rhetorical and indirect jailbreak techniques, including poetic camouflage, where harmful intent is concealed within seemingly harmless or creative language.
+
+*Manuscript in progress.*
+
+**AI Mental Health and Human-AI Interaction**
+
+Exploring multimodal mental health companions through Zeo, studying text, voice and avatar-based interaction.
+
+Conducted a pilot involving 117 university students to explore interaction modalities and adoption.
+
+*Manuscript under review. Zeo is a research prototype, not a clinically validated system.*
+
+---
+
+### Selected work
+
+**1. Cartify - AI Shopping Agent**
+
+A voice-first AI shopping agent that translates natural language requests into product discovery and shopping carts while considering budget and dietary constraints.
+
+- First Place - Groq x Llama track, Raise Your Hack 2025.
+- Built using React, TypeScript, Supabase, Groq and ElevenLabs.
+
+**2. Zeo - Multimodal AI Mental Health Companion**
+
+An AI companion prototype exploring multimodal interaction, emotional context, safety workflows and human escalation.
+
+- First Place - Adult / Post-Secondary category, PeerBridge Mental Health Hacks 2025.
+- Pilot involving 117 university students.
+
+**3. Zesty - Unrecommendation Engine**
+
+An AI-powered system exploring negative preference signals to understand what users do not want, rather than simply recommending more content.
+
+- Honorable Mention - Qloo LLM Hackathon 2025.
+- Built around preference intelligence and LLM-powered reasoning.
+
+**4. Open Source - Accord Project**
+
+Contributed to the Accord Project ecosystem through open-source development.
+
+- 9+ merged pull requests.
+- Worked on collaborative development, code contributions and project workflows.
+
+**5. Document Intelligence and Agentic Systems**
+
+Building and experimenting with reliable AI document workflows involving retrieval, structured extraction, validation and tool integration.
+
+Exploring LangGraph, MCP and LLM-based document processing.
+
+---
+
+### Experience
+
+**AI Data Engineer Intern - ProductSquads**
+
+Working on AI engineering workflows, LLM evaluation, retrieval systems and document intelligence.
+
+**Open Source Contributor - Accord Project**
+
+Contributing to open-source software and collaborative engineering.
+
+---
+
+### Technologies and tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,c,react,nextjs,nodejs,postgres,mongodb,redis,supabase,docker,aws,git,github,linux,bash&perline=9" />
+</p>
+
+**AI / ML:** LLMs, RAG, LangChain, LangGraph, MCP, vector databases, Groq, prompt engineering, model evaluation.
+
+**Engineering:** REST APIs, full-stack development, databases, asynchronous workflows, cloud infrastructure and automation.
+
+---
+
+### Beyond the terminal
+
+I also enjoy video editing, visual storytelling, creative experimentation and exploring how technology can be communicated through design.
+
+I like building things, sharing what I learn and collaborating with people who enjoy solving difficult problems.
+
+---
+
+### Let's connect
+
+Interested in research collaborations, open-source projects and engineering opportunities around LLM security, agentic AI and reliable AI systems.
+
+<p align="center">
+  <a href="mailto:dteja2468@gmail.com">dteja2468@gmail.com</a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/dharmatejapola">LinkedIn</a> ·
+  <a href="https://twitter.com/tejapola_">X</a>
+</p>
+
+<p align="center">
+  <i>Curiosity drives research. Engineering turns ideas into reality.</i>
+</p>
